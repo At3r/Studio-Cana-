@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agendamento demonstrativo de atividades.">
+  <title>Agendamento | Studio Canaã</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages.js"></script>
+</head>
+<body>
+<header class="site-header" data-header></header>
+<main>
+<section class="container page-hero"><div class="eyebrow">Organize sua rotina</div><h1>Agendamento de atividades.</h1><p>Registre uma reserva de demonstração neste navegador.</p></section>
+<section class="container page-content"><div class="grid two">
+  <section class="panel"><h2>Novo agendamento</h2><form id="booking-form" class="form-grid">
+    <div class="field full"><label for="booking-name">Nome de exibição</label><input id="booking-name" maxlength="60" required placeholder="Seu nome"></div>
+    <div class="field full"><label for="booking-activity">Atividade</label><select id="booking-activity"><option>Musculação</option><option>Treino funcional</option><option>Aula coletiva</option><option>Avaliação com profissional</option></select></div>
+    <div class="field"><label for="booking-date">Data</label><input id="booking-date" type="date" required></div>
+    <div class="field"><label for="booking-time">Horário</label><select id="booking-time"><option>07:00</option><option>08:00</option><option>09:00</option><option>12:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option></select></div>
+    <div class="field full"><button type="submit">Salvar agendamento local</button></div>
+  </form><p id="booking-feedback" class="muted" aria-live="polite"></p></section>
+  <aside class="panel"><h2>Seus registros</h2><div id="booking-list" class="list"></div><p class="notice" style="margin-top:1rem">A reserva não é enviada à academia nem confirma vaga real. O sistema não consulta disponibilidade.</p></aside>
+</div></section>
+</main>
+<footer class="footer" data-footer></footer>
+</body>
+</html>

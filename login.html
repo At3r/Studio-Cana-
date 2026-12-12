@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração local de cadastro e perfil.">
+  <title>Entrar | Studio Canaã</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages.js"></script>
+</head>
+<body>
+<header class="site-header" data-header></header>
+<main>
+<section class="container page-hero"><div class="eyebrow">Área do aluno</div><h1>Bem-vindo ao Studio Canaã.</h1><p>Crie um perfil demonstrativo neste navegador.</p></section>
+<section class="container page-content"><div class="grid two">
+  <section class="panel"><h2>Cadastro demonstrativo</h2><form id="login-form" class="form-grid">
+    <div class="field full"><label for="user-name">Nome de exibição</label><input id="user-name" required maxlength="60" placeholder="Como devemos chamar você?"></div>
+    <div class="field full"><label for="user-email">E-mail (somente exemplo)</label><input id="user-email" type="email" required placeholder="voce@exemplo.com"></div>
+    <div class="field full"><label for="user-password">Senha de demonstração</label><input id="user-password" type="password" required minlength="6" autocomplete="new-password" placeholder="Não use uma senha real"></div>
+    <div class="field full"><button type="submit">Criar perfil local</button></div>
+  </form><p id="login-feedback" class="muted" aria-live="polite"></p></section>
+  <aside class="panel"><h2>Sessão neste navegador</h2><div id="login-status">Carregando...</div><hr><div class="notice">Esta página não autentica usuários de verdade. A senha não é salva, e o perfil fica apenas neste navegador. Não use credenciais reais.</div></aside>
+</div></section>
+</main>
+<footer class="footer" data-footer></footer>
+</body>
+</html>

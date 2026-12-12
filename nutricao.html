@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Registro de alimentos e estimativa de calorias.">
+  <title>Nutrição | Studio Canaã</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/app.js"></script>
+  <script defer src="js/pages.js"></script>
+</head>
+<body>
+<header class="site-header" data-header></header>
+<main>
+<section class="container page-hero"><div class="eyebrow">Hábitos alimentares</div><h1>Nutrição & calorias.</h1><p>Registre alimentos e acompanhe estimativas aproximadas de energia e macronutrientes.</p></section>
+<section class="container page-content">
+  <div class="notice">Os valores são aproximados por 100 g e variam conforme marca, preparo e porção. Isto não é uma dieta prescrita nem substitui um nutricionista.</div>
+  <div class="grid two" style="margin-top:1rem">
+    <section class="panel">
+      <h2>Adicionar alimento</h2>
+      <form id="food-form" class="form-grid">
+        <div class="field full"><label for="food-name">Alimento</label><select id="food-name" required>
+          <option value="banana">Banana</option><option value="ovo">Ovo</option><option value="arroz cozido">Arroz cozido</option><option value="feijão cozido">Feijão cozido</option><option value="frango grelhado">Frango grelhado</option><option value="maçã">Maçã</option><option value="iogurte natural">Iogurte natural</option><option value="pão francês">Pão francês</option><option value="aveia">Aveia</option><option value="leite integral">Leite integral</option>
+        </select></div>
+        <div class="field full"><label for="food-grams">Porção em gramas</label><input id="food-grams" type="number" min="1" max="2000" value="100" required></div>
+        <div class="field full"><button type="submit">Adicionar ao diário</button></div>
+      </form>
+      <hr><div class="field"><label for="kcal-goal">Referência diária opcional (kcal)</label><input id="kcal-goal" type="number" min="1" value="2000"></div>
+      <div class="progress"><span id="kcal-progress"></span></div><p id="kcal-progress-label" class="muted">0 de 2000 kcal (estimativa)</p>
+    </section>
+    <section class="panel">
+      <h2>Resumo registrado</h2>
+      <div class="stat-row"><div class="stat"><span class="muted">Energia</span><strong id="food-kcal">0</strong><small>kcal</small></div><div class="stat"><span class="muted">Proteínas</span><strong id="food-protein">0 g</strong></div><div class="stat"><span class="muted">Carboidratos</span><strong id="food-carbs">0 g</strong></div></div>
+      <div class="stat"><span class="muted">Gorduras estimadas</span><strong id="food-fat">0 g</strong></div>
+      <div class="actions"><button id="clear-foods" class="secondary" type="button">Limpar diário</button></div>
+    </section>
+  </div>
+  <section class="panel" style="margin-top:1rem"><div class="section-head"><h2>Alimentos registrados</h2></div><div id="food-list" class="list"></div></section>
+</section>
+</main>
+<footer class="footer" data-footer></footer>
+</body>
+</html>
